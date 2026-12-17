@@ -1,37 +1,18 @@
 ---
 title: "About"
-description: "A bit about me and this blog."
+description: "About Unconditional Koekake—enjoying the simple moment of saying hello to strangers in Tokyo."
 ---
 
-AstroPaper is a minimal, accessible and SEO-friendly blog theme built with [Astro](https://astro.build/) and [Tailwind CSS](https://tailwindcss.com/).
+**Unconditional Koekake** (*Un-kake*) is about enjoying the present moment of saying hello to someone in public—simply because you feel like it.
 
-![Astro Paper](@/assets/images/astropaper-og.jpg)
+In Japanese, *koekake* means calling out to someone or offering a brief greeting. Here, the focus isn't on getting somewhere else or forcing an outcome. It's about showing up with natural curiosity, sharing a warm moment like a passing breeze, and enjoying the exchange for what it is—then walking away light, no matter what happens next.
 
-AstroPaper provides a solid foundation for blogs, or even portfolios\_ with full markdown support, built-in dark mode, and a clean layout that works out-of-the-box.
+## What You'll Find Here
 
-The blog posts in this theme also serve as guides, docs or example articles\_ making AstroPaper a flexible starting point for your next content-driven site.
+- Notes on being fully present and enjoying spontaneous interactions
+- Small observations from walking the streets of Tokyo
+- Reflections on how our own lightness shapes the atmosphere around us
 
-## Features
+Think of this site as an open notebook. Feel free to read around and take whatever resonates with you.
 
-AstroPaper comes with a set of useful features that make content publishing easy and effective:
-
-- SEO-friendly
-- Fast performance
-- Light & dark mode
-- Highly customizable
-- Organizable blog posts
-- Responsive & accessible
-- Static search with [PageFind](https://pagefind.app/)
-- Automatic social image generation
-
-and so much more.
-
-## Show your support
-
-If you like [AstroPaper](https://github.com/satnaing/astro-paper), consider giving it a star ⭐️.
-
-Found a bug 🐛 or have an improvement ✨ in mind? Feel free to open an [issue](https://github.com/satnaing/astro-paper/issues), submit a [pull request](https://github.com/satnaing/astro-paper/pulls) or start a [discussion](https://github.com/satnaing/astro-paper/discussions).
-
-If you find this theme helpful, you can also [sponsor me on GitHub](https://github.com/sponsors/satnaing) or [buy me a coffee](https://buymeacoffee.com/satnaing) to show your support — every penny counts.
-
-Kyay zuu! 🙏🏼
+If you'd like to know more about the philosophy behind this site, start with [What Is Unconditional Koekake?](/posts/what-is-unconditional-koekake/).
